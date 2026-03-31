@@ -1,0 +1,15 @@
+# Arquivos compilados
+target/
+
+# Arquivos do IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
